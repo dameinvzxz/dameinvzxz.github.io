@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="朱襄竹的个人摄影与数字产品作品集——记录真实世界，也用代码创造新的可能。">
+  <meta name="theme-color" content="#f2f0ea">
+  <title>朱襄竹｜摄影与数字创作</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="返回首页">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span>ZHU XIANGZHU</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+      <span class="menu-label">菜单</span><span class="menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#photography" class="nav-link"><span>01</span> 摄影</a>
+      <a href="#coding" class="nav-link"><span>02</span> 创造</a>
+      <a href="#about" class="nav-link"><span>03</span> 关于</a>
+      <a href="#contact" class="nav-link nav-contact">联系我 <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-heading">
+        <div>
+          <p class="eyebrow reveal">Zhu Xiangzhu · Portfolio 2026</p>
+          <h1 id="heroTitle" class="reveal">在真实世界取景，<br><em>用代码继续创作。</em></h1>
+        </div>
+        <div class="hero-intro reveal">
+          <p>摄影是我观察世界的方式，代码是我把想法变成现实的工具。这里收录我的影像，也记录每一次从灵感到作品的尝试。</p>
+          <a class="text-link" href="#photography">探索我的作品 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-media reveal">
+        <img src="assets/images/photo-04.jpg" alt="暖色光影下的人像摄影组图" width="1800" height="900" fetchpriority="high">
+        <figcaption><span>PORTRAIT SERIES</span><span>光落在人物身上，也照亮故事。</span></figcaption>
+      </figure>
+      <div class="hero-footnote" aria-hidden="true"><span>PHOTOGRAPHY × VIBE CODING</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="photography section" id="photography" aria-labelledby="photoTitle">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">01 / Selected photography</p><h2 id="photoTitle">让瞬间，<br>拥有更长的生命。</h2></div>
+        <div class="section-side">
+          <p>从人物的情绪到城市的光影，每一张照片都是一次认真的观看。点击作品，可进入沉浸式浏览。</p>
+          <div class="gallery-filters" role="group" aria-label="筛选摄影作品">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">全部 <span>15</span></button>
+            <button class="filter" type="button" data-filter="portrait" aria-pressed="false">人物 <span>10</span></button>
+            <button class="filter" type="button" data-filter="landscape" aria-pressed="false">风景 <span>05</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="photo-card wide reveal" type="button" data-category="portrait" data-caption="秋日肖像 · 人像系列 01" aria-label="放大查看：秋日肖像">
+          <span class="photo-frame"><img src="assets/images/photo-03.jpg" alt="暖黄色秋叶背景下的双麻花辫少女人像" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>秋日肖像</span><span>PORTRAIT · 01</span></span>
+        </button>
+        <button class="photo-card narrow offset reveal" type="button" data-category="portrait" data-caption="光影之间 · 人像系列 02" aria-label="放大查看：光影之间">
+          <span class="photo-frame"><img src="assets/images/photo-04.jpg" alt="昏暗室内暖光照耀下的人物侧脸" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>光影之间</span><span>PORTRAIT · 02</span></span>
+        </button>
+        <button class="photo-card full reveal" type="button" data-category="portrait" data-caption="情绪片段 · 人像系列 03" aria-label="放大查看：情绪片段">
+          <span class="photo-frame"><img src="assets/images/photo-05.jpg" alt="不同场景与姿态下的情绪人像组图" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>情绪片段</span><span>PORTRAIT · 03</span></span>
+        </button>
+        <button class="photo-card half reveal" type="button" data-category="portrait" data-caption="盛夏绿意 · 人像系列 04" aria-label="放大查看：盛夏绿意">
+          <span class="photo-frame"><img src="assets/images/photo-06.jpg" alt="绿色公园里的清新夏日人像组图" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>盛夏绿意</span><span>PORTRAIT · 04</span></span>
+        </button>
+        <button class="photo-card half reveal" type="button" data-category="portrait" data-caption="午后游园 · 人像系列 05" aria-label="放大查看：午后游园">
+          <span class="photo-frame"><img src="assets/images/photo-07.jpg" alt="绿色草坪与水果主题的清新人像组图" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>午后游园</span><span>PORTRAIT · 05</span></span>
+        </button>
+        <button class="photo-card full reveal" type="button" data-category="portrait" data-caption="风与树影 · 人像系列 06" aria-label="放大查看：风与树影">
+          <span class="photo-frame"><img src="assets/images/photo-08.jpg" alt="深绿色背景中的白裙少女人像" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>风与树影</span><span>PORTRAIT · 06</span></span>
+        </button>
+        <button class="photo-card narrow reveal" type="button" data-category="portrait" data-caption="东方美学 · 人像系列 07" aria-label="放大查看：东方美学">
+          <span class="photo-frame"><img src="assets/images/photo-09.jpg" alt="古建筑背景下的传统服饰人像" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>东方美学</span><span>PORTRAIT · 07</span></span>
+        </button>
+        <button class="photo-card wide offset-small reveal" type="button" data-category="portrait" data-caption="华灯初上 · 人像系列 08" aria-label="放大查看：华灯初上">
+          <span class="photo-frame"><img src="assets/images/photo-10.jpg" alt="灯火与传统服饰交织的中式夜景人像" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>华灯初上</span><span>PORTRAIT · 08</span></span>
+        </button>
+        <button class="photo-card half reveal" type="button" data-category="portrait" data-caption="园林深处 · 人像系列 09" aria-label="放大查看：园林深处">
+          <span class="photo-frame"><img src="assets/images/photo-11.jpg" alt="中式园林里的古典服饰人像组图" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>园林深处</span><span>PORTRAIT · 09</span></span>
+        </button>
+        <button class="photo-card half reveal" type="button" data-category="portrait" data-caption="日常灵光 · 人像系列 10" aria-label="放大查看：日常灵光">
+          <span class="photo-frame"><img src="assets/images/photo-12.jpg" alt="街头与旅行场景中的生活感人像" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>日常灵光</span><span>PORTRAIT · 10</span></span>
+        </button>
+        <button class="photo-card full reveal" type="button" data-category="landscape" data-caption="沿途所见 · 风景系列 01" aria-label="放大查看：沿途所见">
+          <span class="photo-frame"><img src="assets/images/photo-14.jpg" alt="蓝天、建筑、水果摊与灯光组成的生活风景" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>沿途所见</span><span>LANDSCAPE · 01</span></span>
+        </button>
+        <button class="photo-card wide reveal" type="button" data-category="landscape" data-caption="街区观察 · 风景系列 02" aria-label="放大查看：街区观察">
+          <span class="photo-frame"><img src="assets/images/photo-15.jpg" alt="城市街道、夕阳与店铺的日常观察" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>街区观察</span><span>LANDSCAPE · 02</span></span>
+        </button>
+        <button class="photo-card narrow offset reveal" type="button" data-category="landscape" data-caption="蓝调时刻 · 风景系列 03" aria-label="放大查看：蓝调时刻">
+          <span class="photo-frame"><img src="assets/images/photo-16.jpg" alt="暖色灯光与深蓝夜色中的海边风景" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>蓝调时刻</span><span>LANDSCAPE · 03</span></span>
+        </button>
+        <button class="photo-card half reveal" type="button" data-category="landscape" data-caption="蓝色容器 · 风景系列 04" aria-label="放大查看：蓝色容器">
+          <span class="photo-frame"><img src="assets/images/photo-17.jpg" alt="蓝色水桶与橙色晚霞组成的静物和风景" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>蓝色容器</span><span>LANDSCAPE · 04</span></span>
+        </button>
+        <button class="photo-card half reveal" type="button" data-category="landscape" data-caption="时间的街道 · 风景系列 05" aria-label="放大查看：时间的街道">
+          <span class="photo-frame"><img src="assets/images/photo-18.jpg" alt="黑白老街人文与生活场景" width="1800" height="900" loading="lazy" decoding="async"></span>
+          <span class="photo-meta"><span>时间的街道</span><span>LANDSCAPE · 05</span></span>
+        </button>
+      </div>
+      <p class="gallery-note"><span id="visibleCount">15</span> SELECTED SPREADS <span>点击任意作品可全屏查看</span></p>
+    </section>
+
+    <section class="coding section" id="coding" aria-labelledby="codingTitle">
+      <div class="section-heading light reveal">
+        <div><p class="eyebrow">02 / Vibe coding playground</p><h2 id="codingTitle">把灵感做成，<br><em>可以使用的产品。</em></h2></div>
+        <div class="section-side"><p>我把生活中的小需求变成真实的小产品：从体验和界面出发，借助 AI 完成开发，再用自己的使用持续打磨。</p></div>
+      </div>
+
+      <div class="projects-intro reveal"><span>02 PERSONAL BUILDS</span><p>从自己的真实需求出发，构思、设计并借助 AI 完成开发。目前两款产品均为个人自用，尚未上线。</p></div>
+      <div class="case-studies">
+        <article class="real-project wardrobe-project reveal">
+          <div class="case-copy">
+            <div class="case-topline"><span>MINI PROGRAM / 001</span><span class="status"><i></i> 自用 · 未上线</span></div>
+            <p class="eyebrow">LIFESTYLE · OUTFIT ORGANIZER</p>
+            <h3>电子衣橱<span>↗</span></h3>
+            <p class="case-lead">把每天的穿衣灵感，<br>变成自己的生活记录。</p>
+            <p class="case-description">一个从日常穿搭需求出发的电子衣橱。记录拥有的衣物，收藏每日搭配，也用日历回看每一天的穿搭灵感与生活状态。</p>
+            <div class="case-tags"><span>衣物管理</span><span>搭配日历</span><span>生活记录</span></div>
+            <div class="case-role"><span>MY ROLE</span><p>个人项目 · 产品构思 / 视觉设计 / AI 协作开发</p></div>
+          </div>
+          <div class="case-gallery" data-project="wardrobe">
+            <div class="screens-row">
+              <button class="screen-card" type="button" data-caption="电子衣橱 · 今日穿搭"><span class="screen-frame"><img src="assets/images/projects/wardrobe-01.jpg" alt="电子衣橱首页，包含今日穿搭、生活打卡和添加衣物功能" width="1179" height="2556" loading="lazy" decoding="async"></span><span>今日穿搭</span></button>
+              <button class="screen-card" type="button" data-caption="电子衣橱 · 搭配日历"><span class="screen-frame"><img src="assets/images/projects/wardrobe-02.jpg" alt="电子衣橱搭配日历，展示每日搭配记录与生活状态" width="1179" height="2556" loading="lazy" decoding="async"></span><span>搭配日历</span></button>
+              <button class="screen-card" type="button" data-caption="电子衣橱 · 衣物管理"><span class="screen-frame"><img src="assets/images/projects/wardrobe-03.jpg" alt="电子衣橱衣物管理页，支持按分类查看和添加衣物" width="1179" height="2556" loading="lazy" decoding="async"></span><span>我的衣橱</span></button>
+              <button class="screen-card" type="button" data-caption="电子衣橱 · 个人偏好"><span class="screen-frame"><img src="assets/images/projects/wardrobe-04.jpg" alt="电子衣橱个人设置，包含穿搭偏好、搭配记录与数据说明" width="1179" height="2556" loading="lazy" decoding="async"></span><span>个人偏好</span></button>
+            </div>
+            <div class="gallery-controls"><span><b data-screen-current>01</b> / 04 SCREENSHOTS</span><div><button type="button" data-screen-prev aria-label="上一张电子衣橱截图">←</button><button type="button" data-screen-next aria-label="下一张电子衣橱截图">→</button></div></div>
+          </div>
+        </article>
+        <article class="real-project interview-project reveal">
+          <div class="case-copy">
+            <div class="case-topline"><span>MINI PROGRAM / 002</span><span class="status"><i></i> 自用 · 未上线</span></div>
+            <p class="eyebrow">AI · INTERVIEW COMPANION</p>
+            <h3>AI 面试喵<span>↗</span></h3>
+            <p class="case-lead">从“准备面试”，<br>到“真正练习一次”。</p>
+            <p class="case-description">一款面向 AI 产品经理的个人面试陪练工具。选择岗位或粘贴职位描述，进行模拟问答，并在练习后查看四维评分与参考答案。</p>
+            <div class="case-tags"><span>模拟面试</span><span>真题检索</span><span>AI 评分反馈</span></div>
+            <div class="case-role"><span>MY ROLE</span><p>个人项目 · 产品构思 / 视觉设计 / AI 协作开发</p></div>
+          </div>
+          <div class="case-gallery" data-project="interview">
+            <div class="screens-row">
+              <button class="screen-card" type="button" data-caption="AI 面试喵 · 面试准备"><span class="screen-frame"><img src="assets/images/projects/interview-01.jpg" alt="AI 面试喵首页，支持选择岗位或粘贴职位描述并开始模拟面试" width="1179" height="2556" loading="lazy" decoding="async"></span><span>面试准备</span></button>
+              <button class="screen-card" type="button" data-caption="AI 面试喵 · 模拟问答"><span class="screen-frame"><img src="assets/images/projects/interview-02.jpg" alt="AI 面试喵模拟面试界面，展示面经考点、面试问题与回答区域" width="1179" height="2556" loading="lazy" decoding="async"></span><span>模拟问答</span></button>
+              <button class="screen-card" type="button" data-caption="AI 面试喵 · 评分报告"><span class="screen-frame"><img src="assets/images/projects/interview-03.jpg" alt="AI 面试喵四维评分报告页面，提供分项反馈与总评" width="1179" height="2556" loading="lazy" decoding="async"></span><span>评分报告</span></button>
+            </div>
+            <div class="gallery-controls"><span><b data-screen-current>01</b> / 03 SCREENSHOTS</span><div><button type="button" data-screen-prev aria-label="上一张AI面试喵截图">←</button><button type="button" data-screen-next aria-label="下一张AI面试喵截图">→</button></div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="aboutTitle">
+      <p class="eyebrow reveal">03 / About me</p>
+      <div class="about-layout">
+        <h2 id="aboutTitle" class="reveal">相机让我观察，<br><em>代码让我构建。</em></h2>
+        <div class="about-copy reveal">
+          <p class="about-lead">你好，我是朱襄竹，欢迎来到我的个人创作空间。</p>
+          <p>我关心真实生活中的细节，也乐于探索技术带来的新可能。摄影让我学习观察、表达与审美；Vibe Coding 让我把产品想法快速转化为实际体验。两者看似不同，却都需要好奇、判断和持续打磨。</p>
+          <p>这个网站会持续记录我的作品与成长。希望下一次更新时，又能带来一些值得期待的新东西。</p>
+        </div>
+      </div>
+      <dl class="about-facts reveal">
+        <div><dt>FOCUS / 关注方向</dt><dd>摄影 · 视觉表达 · 数字产品</dd></div>
+        <div><dt>APPROACH / 创作方式</dt><dd>观察 · 思考 · 构建 · 迭代</dd></div>
+        <div><dt>STATUS / 当前状态</dt><dd><span class="availability-dot"></span> 开放新的工作机会</dd></div>
+      </dl>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-inner reveal">
+        <p class="eyebrow">Have a conversation</p>
+        <h2 id="contactTitle">很高兴，<br>与你认识。</h2>
+        <p>如果你对我的作品或经历感兴趣，欢迎与我联系。</p>
+        <a class="contact-email" href="mailto:1831537213@qq.com">1831537213@qq.com <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">◉</span><span>ZHU XIANGZHU</span></a>
+    <p>观察世界，也创造世界。</p>
+    <p>© <span id="year">2026</span> · BUILT WITH CURIOSITY</p>
+    <a href="#top" class="back-top">回到顶部 ↑</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="摄影作品全屏浏览">
+    <div class="lightbox-top"><span id="lightboxCounter">01 / 15</span><button type="button" id="lightboxClose" aria-label="关闭全屏浏览">关闭 <span aria-hidden="true">×</span></button></div>
+    <div class="lightbox-stage">
+      <button class="lightbox-arrow previous" id="lightboxPrev" type="button" aria-label="上一张作品">←</button>
+      <figure><img id="lightboxImage" src="assets/images/photo-03.jpg" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+      <button class="lightbox-arrow next" id="lightboxNext" type="button" aria-label="下一张作品">→</button>
+    </div>
+    <p class="lightbox-help">使用 ← → 切换 · ESC 关闭</p>
+  </dialog>
+</body>
+</html>
